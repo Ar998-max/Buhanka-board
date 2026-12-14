@@ -16,13 +16,20 @@ PCB schematic, layouting, and 3d view
 <img width="597" height="562" alt="Screenshot 2026-12-11 231855" src="https://github.com/user-attachments/assets/c318c774-02ad-4623-8d82-23dc67c39075" />
 Above is the core board interface, with the mcu and pins.
 
+
+
 <img width="337" height="582" alt="Screenshot 2026-12-11 231806" src="https://github.com/user-attachments/assets/da54ff4c-9d0b-4a88-90c4-996ae819f57c" />
 Powersupply, and mounting holes
+
+
 
 <img width="560" height="437" alt="Screenshot 2026-12-11 231700" src="https://github.com/user-attachments/assets/1dc0e1fd-7c7a-4d0b-af3a-b20f69668a42" />
 routing
 
+
+
 <img width="1471" height="986" alt="Screenshot 2026-12-11 225509" src="https://github.com/user-attachments/assets/38e9bf9d-53e2-4356-a930-4b914c4c369c" />
 3d view in cad. 
+
 
 Multicolor illustrations as per my knowledge are only supported by jlcpcb through EasyEDA. I separately added those in blender, it is not present in the design files, though the text on the back is just the back silkscreen, 
